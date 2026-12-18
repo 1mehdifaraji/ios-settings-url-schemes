@@ -334,6 +334,10 @@ Software Update
 
 prefs:root=General&path=SOFTWARE_UPDATE_LINK
 
+Beta Updates
+
+os-beta-updates://
+
 iPhone Storage
 
 prefs:root=General&path=STORAGE_MGMT
